@@ -18,3 +18,7 @@ Inputs are synthetic and editable. Average accelerator power = idle power + util
 ## Project status
 AI-assisted educational portfolio prototype; synthetic examples only. Review and adapt before claiming expertise. Not production-ready. Python 3.10+, standard library only.
 Run tests from this project folder: `python -m unittest discover -s tests -v`.
+
+## Reproducible evaluation
+
+The input JSON contains scenario names, accelerator count, idle/peak kW, utilization (0–1), other IT load, hours, PUE (at least 1), USD/kWh and kg CO2e/kWh. Compare the sample output with independent hand calculations and run the supplied unit tests. Record assumptions, commit and observed errors. This is a planning baseline, not measured savings or a procurement recommendation. Next steps: sensitivity analysis and validation against telemetry. No fresh runtime tests were performed in this documentation review.
